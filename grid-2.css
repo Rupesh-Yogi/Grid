@@ -1,0 +1,42 @@
+.container {
+    border: 2px solid black;
+    display: grid;
+    grid-template-areas: "nav nav nav"
+                        "side article article"
+                        "footer footer footer"
+                        "syn gf jlfkd";
+ height: 300px;
+   
+
+}
+
+.items {
+    border: 2px solid red;
+    height: 55px;
+    width: 55px;
+}
+
+
+.item-1 {
+    grid-area: nav;
+place-items: center;
+
+}
+
+.item-2 {
+    grid-template-areas: side;
+    align-self: center;
+    justify-self: center;
+
+}
+
+.item-3 {
+    grid-area: article;
+
+}
+
+.item-4 {
+    grid-area:footer;
+
+}
+
